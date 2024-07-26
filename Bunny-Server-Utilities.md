@@ -1,4 +1,4 @@
-# Commands
+## Commands
 * /bsu, /bunnyserverutility, /bunnyserverutilities
 * /sethome, /home
 * /back
