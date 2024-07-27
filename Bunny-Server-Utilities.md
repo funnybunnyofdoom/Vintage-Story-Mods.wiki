@@ -4,7 +4,9 @@
 > /bunnyserverutility help - Displays help information about the entire mod  
 > /bunnyserverutilities help - Displays help information about the entire mod
 > 
->/bsu version | /bunnyserverutility version | /bunnyserverutilities version - Displays version information for Bunny's Server Utilities
+> /bsu version - Displays version information for Bunny's Server Utilities  
+> /bunnyserverutility version - Displays version information for Bunny's Server Utilities  
+> /bunnyserverutilities version - Displays version information for Bunny's Server Utilities  
 * /sethome, /home
 * /back
 * /spawn
