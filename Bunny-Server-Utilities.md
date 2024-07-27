@@ -13,6 +13,7 @@
 > /sethome disable - disables the /sethome module  
 > /sethome costitem - Set the item that will be consumed to set a home IF /tpcosts is enabled  
 > /sethome costqty - set the number of items that will be consumed to set a home IF /tpcosts is enabled  
+> /sethome help - Displays help information for the /sethome command
 * /back
 * /spawn
 * /tpcost
