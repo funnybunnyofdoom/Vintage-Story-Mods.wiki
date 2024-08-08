@@ -1,5 +1,5 @@
 ## Modules
-*  [JPM - Just Private Messages](#/jpm,-/dm,-/reply,-/r-Just Private Message)  
+*  [JPM - Just Private Messages](#/jpm,-/dm,-/reply,-/r-just private message)  
 *  Home  
 *  back  
 *  spawn  
