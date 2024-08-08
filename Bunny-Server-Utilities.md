@@ -182,3 +182,17 @@ Allows the players to send private messages.
 *  /reply - Replies to the last person to message you.  
 ***
  
+## Privileges
+using these privileges you can set granular permissions for your players.  
+Grant a privilege: /player [playername] privilege grant [privilegeName]  
+Remove a privilege: /player [playername] privilege revoke [privilegeName]  
+* home - grants the ability to use home teleport  
+* back - grants the ability to use back teleport  
+* grtp - grants the ability to use grtp teleport  
+* ssm - grants the ability to add/remove messages to the simple server messages list  
+* warn - grants the ability to add to and view the warned players list  
+* tpt - grants the ability to request to teleport to a player  
+* rtp - grants the ability to use the random teleport  
+* ironman - grants the ability to use the ironman module  
+* jpmadmin - Allows the user to perform admin jpm commands and see chats  
+* pm - grants the ability to send private messages  
