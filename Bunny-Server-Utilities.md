@@ -147,8 +147,22 @@ This command will teleport a player to a random location
 ***
  
 ### /ironman  
+Disables teleports, drops all items, and teleports the player into the deep wilderness.
+*  /ironman enable - Allows players to use the /ironman command  
+*  /ironman disable - Disables the Ironman module  
+*  /ironman highscores - displays the highscores of ironman players  
+*  /ironman confirm - after using /ironman you must confirm before teleportation  
+*  /ironman - After confirmation you will be teleported with none of your items to a random location. All teleports will be disabled.  
+*  /ironman help - Displays help for the ironman module  
 ***
  
-### /jpm, /dm, /reply, /r  
+### /jpm, /dm, /reply, /r  - Just Private Message
+Allows the players to send private messages.
+*  /jpm help - Displays help for the JPM module  
+*  /jpm enable - Enables the private message module  
+*  /jpm disable - disables the private message module  
+*  /dm [Playername] [Message] - sends a private message to the target player.  
+*  /r - Replies to the last person to message you.  
+*  /reply - Replies to the last person to message you.  
 ***
  
