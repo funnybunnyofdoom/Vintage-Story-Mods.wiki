@@ -1,3 +1,20 @@
+## Modules
+*  JPM - Just Private Messages  
+*  Home  
+*  back  
+*  spawn  
+*  tpcost  - Teleport Cost
+*  GRTP - Group Teleport  
+*  Join Announce
+*  Rising Sun  
+*  Bunny Bell  
+*  Remove Deny  
+*  cooldown  
+*  SSM - Simple Server Messages  
+*  Warn
+*  JPM - Just Private Message
+***
+  
 ## Commands
 ### /bsu, /bunnyserverutility, /bunnyserverutilities
 * /bsu help - Displays help information about the entire mod  
