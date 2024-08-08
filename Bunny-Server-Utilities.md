@@ -45,6 +45,15 @@
 > /tpcost disable - disables costs for all teleports  
 > /tpcost help - Displays in-game help for /tpcost commands  
 * /grtp
+> /grtp - Teleports the player to a point that changes every set period of time  
+> /grtp radius [Number] - set the radius from world center that the teleport point could be set  
+> /grtp now - Sets the GRTP point to move as soon as possible
+> /grtp enable - Enables the /grtp module  
+> /grtp disable - Disables the /grtp module  
+> /grtp costitem [ItemName] - Set the item that will be consumed to use grtp IF /tpcosts is enabled (Format: game:stick)  
+> /grtp costqty [Number] - set the number of items that will be consumed to use grtp IF /tpcosts is enabled  
+> /grtp playercooldown [Number] - Sets the time in minutes players must wait between /grtp attempts  
+> /grtp help - Displays help information for the /grtp command 
 * /joinannounce
 * /rs
 * /bb
