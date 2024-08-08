@@ -103,9 +103,30 @@ If you have a teleport cooldown active, this will list them all
 *  /cooldown - Displays a list of all your cooldowns  
 ***
   
-### /ssm  
+### /ssm  - Simple Server Messages
+This module broadcasts custom messages to the server.
+*  /ssm add [Enter Message Here] - adds the entered message to the boradcast list
+*  /ssm remove [Number] - Remove the message at the numbers index
+*  /ssm list - Lists all the current messages
+*  /frequecy [number] - set the how many minutes between each server message
+***
+ 
 ### /warn  
+This module allows an admin to log a player in a warning list to view player information and infractions at a later date. This does not inform the player that they have been warned.
+*  /warn list - Displays a list of the players with warnings
+*  /warn list [playername] - Displays a list of the player's warnings  
+*  /warn [playername] [reason] - logs a warning for the player with a written reason  
+***
+ 
 ### /tpt, /tpaccept, /tpdeny  
+***
+ 
 ### /rtp  
+***
+ 
 ### /ironman  
+***
+ 
 ### /jpm, /dm, /reply, /r  
+***
+ 
