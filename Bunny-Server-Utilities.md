@@ -10,80 +10,80 @@
   
 ### /sethome, /home
 Allows the player to set a home point. By default, only one home point is allowed. The admin can increase the number of homes the players can save. 
-> /sethome - sets your current location as your home point for the /home command  
-> /sethome enable - Enables the /sethome module  
-> /sethome disable - Disables the /sethome module  
-> /sethome costitem [ItemName] - Set the item that will be consumed to set a home IF /tpcosts is enabled (Format: game:stick)  
-> /sethome costqty [Number] - set the number of items that will be consumed to set a home IF /tpcosts is enabled  
-> /sethome help - Displays help information for the /sethome command  
->  
-> /home - Teleports the user to their home location, set with /sethome  
-> /home enable - Enables the /home module  
-> /home disable - Disables the /home module  
-> /home costitem [ItemName] - Set the item that will be consumed to teleport to home IF /tpcosts is enabled (Format: game:stick)    
-> /home costqty [Number] - set the number of items that will be consumed to teleport to home IF /tpcosts is enabled  
-> /home help - Displays help information for the /home command  
-> /home limit [Number] - Sets a limit of [Number] homes that can be set. 
-> /home delete [Number] - removes the home corresponding to the number entered  
+*  /sethome - sets your current location as your home point for the /home command  
+*  /sethome enable - Enables the /sethome module  
+*  /sethome disable - Disables the /sethome module  
+*  /sethome costitem [ItemName] - Set the item that will be consumed to set a home if /tpcosts is enabled (Format: game:stick)  
+*  /sethome costqty [Number] - set the number of items that will be consumed to set a home if /tpcosts is enabled  
+*  /sethome help - Displays help information for the /sethome command  
+*   
+*  /home - Teleports the user to their home location, set with /sethome  
+*  /home enable - Enables the /home module  
+*  /home disable - Disables the /home module  
+*  /home costitem [ItemName] - Set the item that will be consumed to teleport to home IF /tpcosts is enabled (Format: game:stick)    
+*  /home costqty [Number] - set the number of items that will be consumed to teleport to home IF /tpcosts is enabled  
+*  /home help - Displays help information for the /home command  
+*  /home limit [Number] - Sets a limit of [Number] homes that can be set. 
+*  /home delete [Number] - removes the home corresponding to the number entered  
 ***
   
 ### /back
 A back point is saved each time the player teleports with BSU or dies. you can then use the back command to return to that point. 
-> /back - teleports the player to the location they last used a teleport from BSU or died  
-> /back enable - Enables the /back module  
-> /back disable - Disables the /back module  
-> /back costitem [ItemName]- Set the item that will be consumed to use /back IF /tpcosts is enabled (Format: game:stick)  
-> /back costqty [Number] - set the number of items that will be consumed to use /back IF /tpcosts is enabled  
-> /back help - Displays help information for the /back command  
-> /back playercooldown [Number] - Sets the cooldown timer for players to [Number] in minutes 
+*  /back - teleports the player to the location they last used a teleport from BSU or died  
+*  /back enable - Enables the /back module  
+*  /back disable - Disables the /back module  
+*  /back costitem [ItemName]- Set the item that will be consumed to use /back IF /tpcosts is enabled (Format: game:stick)  
+*  /back costqty [Number] - set the number of items that will be consumed to use /back IF /tpcosts is enabled  
+*  /back help - Displays help information for the /back command  
+*  /back playercooldown [Number] - Sets the cooldown timer for players to [Number] in minutes 
 ***
   
 ### /spawn
 Allows the player to teleport to the spawn point set with /setspawn  
-> /spawn - Teleports the player to the spawn point  
-> /spawn enable - Enables the /spawn command  
-> /spawn disable - disables the /spawn command  
-> /spawn help - Displays in-game help for the /spawn command  
-> /spawn playercooldown [Number] - Sets the time in minutes players must wait between /spawn attempts  
-> /spawn costitem [ItemName] - Set the item that will be consumed to teleport to spawn IF /tpcosts is enabled (Format: game:stick)    
-> /spawn costqty [Number] - set the number of items that will be consumed to teleport to spawn IF /tpcosts is enabled  
+*  /spawn - Teleports the player to the spawn point  
+*  /spawn enable - Enables the /spawn command  
+*  /spawn disable - disables the /spawn command  
+*  /spawn help - Displays in-game help for the /spawn command  
+*  /spawn playercooldown [Number] - Sets the time in minutes players must wait between /spawn attempts  
+*  /spawn costitem [ItemName] - Set the item that will be consumed to teleport to spawn IF /tpcosts is enabled (Format: game:stick)    
+*  /spawn costqty [Number] - set the number of items that will be consumed to teleport to spawn IF /tpcosts is enabled  
 ***
   
 ### /tpcost
 Allows the admin to set teleport costs for each teleport  
-> /tpcost enable - When this is enabled you can set costitem and costqty for teleports  
-> /tpcost disable - disables costs for all teleports  
-> /tpcost help - Displays in-game help for /tpcost commands  
+*  /tpcost enable - When this is enabled you can set costitem and costqty for teleports  
+*  /tpcost disable - disables costs for all teleports  
+*  /tpcost help - Displays in-game help for /tpcost commands  
 ***
   
 ### /grtp - Group Teleport
 At a configurable interval, a new teleport point will be generated within a set radius. An admin can change the radius and the cooldown.  
-> /grtp - Teleports the player to a point that changes every set period of time  
-> /grtp radius [Number] - set the radius from world center that the teleport point could be set  
-> /grtp cooldown [Number] - Sets the amount of time in minutes before a new GRTP point is generated
-> /grtp now - Sets the GRTP point to move as soon as possible
-> /grtp enable - Enables the /grtp module  
-> /grtp disable - Disables the /grtp module  
-> /grtp costitem [ItemName] - Set the item that will be consumed to use grtp IF /tpcosts is enabled (Format: game:stick)  
-> /grtp costqty [Number] - set the number of items that will be consumed to use grtp IF /tpcosts is enabled  
-> /grtp playercooldown [Number] - Sets the time in minutes players must wait between /grtp attempts  
-> /grtp help - Displays help information for the /grtp command  
+*  /grtp - Teleports the player to a point that changes every set period of time  
+*  /grtp radius [Number] - set the radius from world center that the teleport point could be set  
+*  /grtp cooldown [Number] - Sets the amount of time in minutes before a new GRTP point is generated
+*  /grtp now - Sets the GRTP point to move as soon as possible
+*  /grtp enable - Enables the /grtp module  
+*  /grtp disable - Disables the /grtp module  
+*  /grtp costitem [ItemName] - Set the item that will be consumed to use grtp IF /tpcosts is enabled (Format: game:stick)  
+*  /grtp costqty [Number] - set the number of items that will be consumed to use grtp IF /tpcosts is enabled  
+*  /grtp playercooldown [Number] - Sets the time in minutes players must wait between /grtp attempts  
+*  /grtp help - Displays help information for the /grtp command  
 ***
   
 ### /joinannounce
 When enabled, the server will send a message informing the players that a new player has joined for the first time.  
-> /joinannounce enable - When this is enabled the server will receive a broadcast message each time a new user joins the server for the first time.  
-> /joinannounce disable - disables the join announce module  
-> /joinannounce help - Displays in-game help for /joinannounce  
+* /joinannounce enable - When this is enabled the server will receive a broadcast message each time a new user joins the server for the first time.  
+* /joinannounce disable - disables the join announce module  
+* /joinannounce help - Displays in-game help for /joinannounce  
 ***
   
 ### /rs - Bunny's Rising Sun
 Bunny's Rising Sun will advance the time to the set "Dawn" point if a new player logs into the server for the first time after the "Dusk" point. 
-> /rs dawn - Sets the time that Rising Sun will advance the time to  
-> /rs dusk - Sets the time that Rising Sun considers "Night time"  
-> /rs disable - disables the rising sun module  
-> /rs enable - enables the rising sun module  
-> /rs help - displays help for the rising sun module  
+*  /rs dawn - Sets the time that Rising Sun will advance the time to  
+*  /rs dusk - Sets the time that Rising Sun considers "Night time"  
+*  /rs disable - disables the rising sun module  
+*  /rs enable - enables the rising sun module  
+*  /rs help - displays help for the rising sun module  
 ***
   
 ### /bb  
