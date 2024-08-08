@@ -1,6 +1,6 @@
 ## Modules
 *  JPM - Just Private Messages 
-*  [Home](#home)  
+*  [Home](#sethome-home)  
 *  [back](#back)  
 *  spawn  
 *  tpcost  - Teleport Cost
