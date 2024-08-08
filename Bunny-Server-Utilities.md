@@ -55,7 +55,16 @@
 > /grtp playercooldown [Number] - Sets the time in minutes players must wait between /grtp attempts  
 > /grtp help - Displays help information for the /grtp command 
 * /joinannounce
-* /rs
+> /joinannounce enable - When this is enabled the server will receive a broadcast message each time a new user joins the server for the first time.  
+> /joinannounce disable - disables the join announce module  
+> /joinannounce help - Displays in-game help for /joinannounce  
+* /rs - Bunny's Rising Sun
+### Bunny's Rising Sun will advance the time to the set "Dawn" point if a new player logs into the server for the first time after the "Dusk" point. 
+> /rs dawn - Sets the time that Rising Sun will advance the time to
+> /rs dusk - Sets the time that Rising Sun considers "Night time"
+> /rs disable - 
+> /rs enable - 
+> /rs help - 
 * /bb
 * /removedeny
 * /cooldowns
