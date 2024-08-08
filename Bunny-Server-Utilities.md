@@ -1,5 +1,5 @@
 ## Modules
-*  [JPM - Just Private Messages](#/bsu,-/bunnyserverutility,-/bunnyserverutilities)  
+*  [JPM - Just Private Messages](#/jpm,-/dm,-/reply,-/r---Just Private Message)  
 *  Home  
 *  back  
 *  spawn  
