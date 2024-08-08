@@ -86,9 +86,23 @@ Bunny's Rising Sun will advance the time to the set "Dawn" point if a new player
 *  /rs help - displays help for the rising sun module  
 ***
   
-### /bb  
+### /bb  - Bunny Bell
+When enabled, a player will hear a "ding" when their name is typed into chat  
+*  /bb help - Displays help information for Bunny Bell  
+*  /bb disable - Disables the Bunny Bell module  
+*  /bb enable - Enables the Bunny Bell module  
+***
+  
 ### /removedeny  
-### /cooldowns  
+This command will remove a denial from the vanilla priviledge system. Currently they are un-reversable without mods, so this command will let you remove that denial through BSU.
+*  /removedeny [playername] [Priviledge] - Removes a privilege denial from the player  
+***
+  
+### /cooldown - List cooldowns for all teleports  
+If you have a teleport cooldown active, this will list them all
+*  /cooldown - Displays a list of all your cooldowns  
+***
+  
 ### /ssm  
 ### /warn  
 ### /tpt, /tpaccept, /tpdeny  
