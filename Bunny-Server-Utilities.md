@@ -7,7 +7,7 @@
 > /bsu version - Displays version information for Bunny's Server Utilities  
 > /bunnyserverutility version - Displays version information for Bunny's Server Utilities  
 > /bunnyserverutilities version - Displays version information for Bunny's Server Utilities  
-* /sethome, /home
+### /sethome, /home
 > /sethome - sets your current location as your home point for the /home command  
 > /sethome enable - Enables the /sethome module  
 > /sethome disable - Disables the /sethome module  
@@ -24,7 +24,7 @@
 > /home limit [Number] - Sets a limit of [Number] homes that can be set. 
 > /home delete [Number] - removes the home corresponding to the number entered
 
-* /back
+### /back
 > /back - teleports the player to the location they last used a teleport from BSU or died  
 > /back enable - Enables the /back module  
 > /back disable - Disables the /back module  
@@ -32,7 +32,7 @@
 > /back costqty [Number] - set the number of items that will be consumed to use /back IF /tpcosts is enabled  
 > /back help - Displays help information for the /back command  
 > /back playercooldown [Number] - Sets the cooldown timer for players to [Number] in minutes 
-* /spawn
+### /spawn
 > /spawn - Teleports the player to the spawn point  
 > /spawn enable - Enables the /spawn command  
 > /spawn disable - disables the /spawn command  
@@ -40,11 +40,11 @@
 > /spawn playercooldown [Number] - Sets the time in minutes players must wait between /spawn attempts  
 > /spawn costitem [ItemName] - Set the item that will be consumed to teleport to spawn IF /tpcosts is enabled (Format: game:stick)    
 > /spawn costqty [Number] - set the number of items that will be consumed to teleport to spawn IF /tpcosts is enabled  
-* /tpcost
+### /tpcost
 > /tpcost enable - When this is enabled you can set costitem and costqty for teleports  
 > /tpcost disable - disables costs for all teleports  
 > /tpcost help - Displays in-game help for /tpcost commands  
-* /grtp
+### /grtp
 > /grtp - Teleports the player to a point that changes every set period of time  
 > /grtp radius [Number] - set the radius from world center that the teleport point could be set  
 > /grtp now - Sets the GRTP point to move as soon as possible
@@ -60,11 +60,11 @@
 > /joinannounce help - Displays in-game help for /joinannounce  
 ### /rs - Bunny's Rising Sun
 Bunny's Rising Sun will advance the time to the set "Dawn" point if a new player logs into the server for the first time after the "Dusk" point. 
-> /rs dawn - Sets the time that Rising Sun will advance the time to
-> /rs dusk - Sets the time that Rising Sun considers "Night time"
-> /rs disable - 
-> /rs enable - 
-> /rs help - 
+> /rs dawn - Sets the time that Rising Sun will advance the time to  
+> /rs dusk - Sets the time that Rising Sun considers "Night time"  
+> /rs disable - disables the rising sun module  
+> /rs enable - enables the rising sun module  
+> /rs help - displays help for the rising sun module  
 * /bb
 * /removedeny
 * /cooldowns
