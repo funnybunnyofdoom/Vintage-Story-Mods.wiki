@@ -118,10 +118,32 @@ This module allows an admin to log a player in a warning list to view player inf
 *  /warn [playername] [reason] - logs a warning for the player with a written reason  
 ***
  
-### /tpt, /tpaccept, /tpdeny  
+### /tpt, /tpaccept, /tpdeny  - Teleport To
+This command allows a player to teleport to another.
+*  /tpt [Playername] - Asks the target player to allow you to teleport to them  
+*  /tpt help - Displays help information for the /tpt command  
+*  /tpt enable - Enables the /tpt module  
+*  /tpt disable - Disables the /tpt module  
+*  /tpt playercooldown [Number] - Sets the cooldown time in minutes for the player to use /tpt
+*  /tpt costqty [Number] - Sets the cost number if /tpcost is enabled
+*  /tpt costitem [ItemName] - Sets the item cost if /tpcost is enabled (Format: game:stick)  
+*  /tpt wipe - Wipes the TPT teleport waitlist. If a /tpt request is stuck, try this  
+*  /tpaccept - Accepts a pending teleport request  
+*  /tpdeny - denies a pending teleport request
 ***
  
-### /rtp  
+### /rtp  - Random Teleport
+This command will teleport a player to a random location
+*  /rtp - Teleports the player to a point that changes every set period of time  
+*  /rtp radius [Number] - set the radius from world center that the teleport point could be set  
+*  /rtp cooldown [Number] - Sets the time in minutes players must wait between /rtp attempts  
+*  /rtp now - Sets the GRTP point to move as soon as possible
+*  /rtp enable - Enables the /rtp module  
+*  /rtp disable - Disables the /rtp module  
+*  /rtp costitem [ItemName] - Set the item that will be consumed to use rtp IF /tpcosts is enabled (Format: game:stick)  
+*  /rtp costqty [Number] - set the number of items that will be consumed to use rtp IF /tpcosts is enabled  
+*  /rtp playercooldown [Number] - Sets the time in minutes players must wait between /rtp attempts  
+*  /rtp help - Displays help information for the /grtp command  
 ***
  
 ### /ironman  
