@@ -1,5 +1,5 @@
 ## Modules
-*  [JPM - Just Private Messages](#/jpm,-/dm,-/reply,-/r---Just Private Message)  
+*  [JPM - Just Private Messages](#/jpm,-/dm,-/reply,-/r-Just Private Message)  
 *  Home  
 *  back  
 *  spawn  
@@ -172,7 +172,7 @@ Disables teleports, drops all items, and teleports the player into the deep wild
 *  /ironman help - Displays help for the ironman module  
 ***
  
-### /jpm, /dm, /reply, /r  - Just Private Message
+### /jpm, /dm, /reply, /r Just Private Message
 Allows the players to send private messages.
 *  /jpm help - Displays help for the JPM module  
 *  /jpm enable - Enables the private message module  
