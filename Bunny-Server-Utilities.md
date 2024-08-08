@@ -1,5 +1,5 @@
 ## Modules
-*  JPM - Just Private Messages  
+*  [JPM - Just Private Messages](#/bsu,-/bunnyserverutility,-/bunnyserverutilities)  
 *  Home  
 *  back  
 *  spawn  
@@ -11,8 +11,7 @@
 *  Remove Deny  
 *  cooldown  
 *  SSM - Simple Server Messages  
-*  Warn
-*  JPM - Just Private Message
+*  Warn  
 ***
   
 ## Commands
