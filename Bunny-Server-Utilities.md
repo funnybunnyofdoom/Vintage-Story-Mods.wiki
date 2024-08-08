@@ -1,5 +1,5 @@
 ## Commands
-* /bsu, /bunnyserverutility, /bunnyserverutilities
+### /bsu, /bunnyserverutility, /bunnyserverutilities
 > /bsu help - Displays help information about the entire mod  
 > /bunnyserverutility help - Displays help information about the entire mod  
 > /bunnyserverutilities help - Displays help information about the entire mod
@@ -54,7 +54,7 @@
 > /grtp costqty [Number] - set the number of items that will be consumed to use grtp IF /tpcosts is enabled  
 > /grtp playercooldown [Number] - Sets the time in minutes players must wait between /grtp attempts  
 > /grtp help - Displays help information for the /grtp command 
-* /joinannounce
+### /joinannounce
 > /joinannounce enable - When this is enabled the server will receive a broadcast message each time a new user joins the server for the first time.  
 > /joinannounce disable - disables the join announce module  
 > /joinannounce help - Displays in-game help for /joinannounce  
