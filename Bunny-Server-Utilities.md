@@ -1,7 +1,7 @@
 ## Modules
 *  JPM - Just Private Messages 
-*  [Home](#sethome-home)  
-*  [back](#back)  
+*  Home
+*  back
 *  spawn  
 *  tpcost  - Teleport Cost
 *  GRTP - Group Teleport  
