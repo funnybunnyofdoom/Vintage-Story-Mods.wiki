@@ -33,7 +33,17 @@
 > /back help - Displays help information for the /back command  
 > /back playercooldown [Number] - Sets the cooldown timer for players to [Number] in minutes 
 * /spawn
+> /spawn - Teleports the player to the spawn point  
+> /spawn enable - Enables the /spawn command  
+> /spawn disable - disables the /spawn command  
+> /spawn help - Displays in-game help for the /spawn command  
+> /spawn playercooldown [Number] - Sets the time in minutes players must wait between /spawn attempts  
+> /spawn costitem [ItemName] - Set the item that will be consumed to teleport to spawn IF /tpcosts is enabled (Format: game:stick)    
+> /spawn costqty [Number] - set the number of items that will be consumed to teleport to spawn IF /tpcosts is enabled  
 * /tpcost
+> /tpcost enable - When this is enabled you can set costitem and costqty for teleports  
+> /tpcost disable - disables costs for all teleports  
+> /tpcost help - Displays in-game help for /tpcost commands  
 * /grtp
 * /joinannounce
 * /rs
