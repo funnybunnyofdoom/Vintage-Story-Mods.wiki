@@ -1,7 +1,7 @@
 ## Modules
-*  [JPM - Just Private Messages](#/jpm,-/dm,-/reply,-/r-just-private-message)  
+*  JPM - Just Private Messages 
 *  Home  
-*  back  
+*  [back](#/back)  
 *  spawn  
 *  tpcost  - Teleport Cost
 *  GRTP - Group Teleport  
