@@ -1,12 +1,12 @@
 ## Commands
 ### /bsu, /bunnyserverutility, /bunnyserverutilities
-> /bsu help - Displays help information about the entire mod  
-> /bunnyserverutility help - Displays help information about the entire mod  
-> /bunnyserverutilities help - Displays help information about the entire mod
-> 
-> /bsu version - Displays version information for Bunny's Server Utilities  
-> /bunnyserverutility version - Displays version information for Bunny's Server Utilities  
-> /bunnyserverutilities version - Displays version information for Bunny's Server Utilities  
+* /bsu help - Displays help information about the entire mod  
+* /bunnyserverutility help - Displays help information about the entire mod  
+* /bunnyserverutilities help - Displays help information about the entire mod
+*  
+* /bsu version - Displays version information for Bunny's Server Utilities  
+* /bunnyserverutility version - Displays version information for Bunny's Server Utilities  
+* /bunnyserverutilities version - Displays version information for Bunny's Server Utilities  
 
 ### /sethome, /home
 Allows the player to set a home point. By default, only one home point is allowed. The admin can increase the number of homes the players can save. 
